@@ -1,10 +1,16 @@
 # PYTHON-PRACTICAL-EXAM
 
 Student Name: Drizzle Mahajan
+
 Registration ID: GF202566203
+
 Group: P6
+
 Question Set: P6-Q14
+
 University: Shoolini University
+
+
 
 # Problem Statement
 
